@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>داشبورد معاون | SMART SCHOOL</title>
+    <link rel="stylesheet" href="../css/student.css">
+    <link rel="stylesheet" href="../css/panel.css">
+</head>
+<body data-role="assistant">
+
+<div class="student-dashboard">
+
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+
+        <div class="sidebar-brand">
+            <div class="brand-icon">SS</div>
+            <div class="brand-text">
+                <h2>SMART SCHOOL</h2>
+                <span>مدرسه هوشمند</span>
+            </div>
+        </div>
+
+        <div class="sidebar-profile">
+            <div class="profile-avatar">م</div>
+            <div class="profile-info">
+                <h3 data-user-name>معاون</h3>
+                <span>معاون مدرسه</span>
+            </div>
+        </div>
+
+        <nav class="sidebar-menu">
+
+            <span class="menu-title">منوی اصلی</span>
+            <a href="./assistant.html" class="menu-item active">
+                <span class="menu-icon">⌂</span>
+                <span>داشبورد</span>
+            </a>
+
+            <a href="#" class="menu-item">
+                <span class="menu-icon">▤</span>
+                <span>دانش‌آموزان</span>
+            </a>
+
+            <a href="#" class="menu-item">
+                <span class="menu-icon">◷</span>
+                <span>حضور و غیاب</span>
+            </a>
+
+            <a href="#" class="menu-item">
+                <span class="menu-icon">!</span>
+                <span>موارد انضباطی</span>
+                <span class="menu-badge">7</span>
+            </a>
+
+            <a href="#" class="menu-item">
+                <span class="menu-icon">▣</span>
+                <span>برنامه هفتگی</span>
+            </a>
+
+            <span class="menu-title">ارتباطات</span>
+            <a href="#" class="menu-item">
+                <span class="menu-icon">✉</span>
+                <span>اطلاع‌رسانی</span>
+            </a>
+
+            <a href="#" class="menu-item">
+                <span class="menu-icon">♧</span>
+                <span>اعلان‌ها</span>
+            </a>
+
+            <span class="menu-title">حساب کاربری</span>
+            <a href="#" class="menu-item">
+                <span class="menu-icon">⚙</span>
+                <span>تنظیمات</span>
+            </a>
+
+            <a href="./index.html" class="menu-item">
+                <span class="menu-icon">◈</span>
+                <span>صفحه اصلی</span>
+            </a>
+
+            <a href="./index.html" class="menu-item logout">
+                <span class="menu-icon">↪</span>
+                <span>خروج از حساب</span>
+            </a>
+
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="sidebar-help">
+                <div class="help-icon">?</div>
+                <div>
+                    <h4>نیاز به راهنمایی داری؟</h4>
+                    <p>با پشتیبانی مدرسه در ارتباط باش.</p>
+                </div>
+                <a href="#">ارتباط ←</a>
+            </div>
+        </div>
+
+    </aside>
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+
+    <!-- Main -->
+    <main class="main-content">
+
+        <!-- Topbar -->
+        <header class="topbar">
+            <div class="topbar-right">
+                <button type="button" class="menu-toggle" id="menuToggle" aria-label="باز کردن منو">☰</button>
+                <div>
+                    <h2>داشبورد معاون</h2>
+                    <p>حضور، نظم و امور اجرایی امروز مدرسه</p>
+                </div>
+            </div>
+
+            <div class="topbar-left">
+                <button type="button" class="icon-button notification-button" aria-label="اعلان‌ها">
+                    ♧
+                    <span class="notification-dot"></span>
+                </button>
+
+                <div class="topbar-user">
+                    <div class="topbar-avatar">م</div>
+                    <div class="topbar-user-info">
+                        <strong data-user-name>معاون</strong>
+                        <span>معاون</span>
+                    </div>
+                    <span class="dropdown-arrow">⌄</span>
+                </div>
+            </div>
+        </header>
+
+
+        <!-- Content -->
+        <div class="dashboard-content">
+
+            <!-- Welcome -->
+            <section class="welcome-card">
+                <div class="welcome-text">
+                    <span class="welcome-label">داشبورد اجرایی</span>
+                    <h1>سلام <span data-user-name>معاون</span>! 👋</h1>
+                    <p>امروز ۴۱۲ دانش‌آموز حاضر هستند و ۷ غیبت بدون اطلاع نیاز به پیگیری دارد. وضعیت مدرسه را اینجا ببین.</p>
+                    <a href="#" class="welcome-button">
+                        مشاهده غیبت‌ها
+                        <span>←</span>
+                    </a>
+                </div>
+
+                <div class="welcome-illustration">
+                    <div class="welcome-circle"><span>🗂️</span></div>
+                    <div class="welcome-decoration decoration-one"></div>
+                    <div class="welcome-decoration decoration-two"></div>
+                </div>
+            </section>
+
+
+            <!-- Stats -->
+            <section class="stats-grid">
+
+                <div class="stat-card">
+                    <div class="stat-top">
+                        <div class="stat-icon green-icon">✓</div>
+                        <span class="stat-caption">حاضر</span>
+                    </div>
+                    <h2>۴۱۲</h2>
+                    <div class="stat-footer"><span class="stat-positive">▲ ۹۴٪</span><span>از ۴۳۸ دانش‌آموز</span></div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-top">
+                        <div class="stat-icon orange-icon">✕</div>
+                        <span class="stat-caption">غایب</span>
+                    </div>
+                    <h2>۱۸</h2>
+                    <div class="stat-footer"><span class="stat-warning">۷ مورد بدون اطلاع</span></div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-top">
+                        <div class="stat-icon blue-icon">⏱</div>
+                        <span class="stat-caption">تأخیر</span>
+                    </div>
+                    <h2>۸</h2>
+                    <div class="stat-footer"><span>ثبت‌شده امروز</span></div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-top">
+                        <div class="stat-icon purple-icon">📱</div>
+                        <span class="stat-caption">تلفن‌های تحویلی</span>
+                    </div>
+                    <h2>۱۵۶</h2>
+                    <div class="stat-footer"><span>در محل نگهداری</span></div>
+                </div>
+            </section>
+
+
+            <!-- Middle Section -->
+            <section class="dashboard-grid">
+
+                <div class="dashboard-card">
+                    <div class="card-header">
+                        <div>
+                            <h3>غیبت‌های نیازمند پیگیری</h3>
+                            <p>دانش‌آموزانی که باید پیگیری شوند</p>
+                        </div>
+                        <a href="#" class="view-all">همه غیبت‌ها</a>
+                    </div>
+                    <div class="assignment-list">
+                        <div class="assignment-item">
+                            <div class="assignment-icon assignment-persian">!</div>
+                            <div class="assignment-info">
+                                <h4>علی رضایی</h4>
+                                <p>دهم الف · تماس با اولیا</p>
+                                <span class="assignment-deadline">۳ روز متوالی</span>
+                            </div>
+                            <span class="status-tag urgent">فوری</span>
+                        </div>
+                        <div class="assignment-item">
+                            <div class="assignment-icon assignment-persian">!</div>
+                            <div class="assignment-info">
+                                <h4>محمد کریمی</h4>
+                                <p>یازدهم · بدون اطلاع</p>
+                                <span class="assignment-deadline">امروز</span>
+                            </div>
+                            <span class="status-tag urgent">فوری</span>
+                        </div>
+                        <div class="assignment-item">
+                            <div class="assignment-icon assignment-science">✚</div>
+                            <div class="assignment-info">
+                                <h4>رضا احمدی</h4>
+                                <p>دهم ب · گواهی پزشکی</p>
+                                <span class="assignment-deadline">۲ روز</span>
+                            </div>
+                            <span class="status-tag pending">در انتظار</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="dashboard-card">
+                    <div class="card-header">
+                        <div>
+                            <h3>برنامه اجرایی امروز</h3>
+                            <p>موارد زمان‌دار امروز</p>
+                        </div>
+                        <a href="#" class="view-all">مشاهده همه</a>
+                    </div>
+                    <div class="schedule-list">
+                        <div class="schedule-item">
+                            <div class="schedule-time"><strong>۷:۵۰</strong><span>۸:۰۰</span></div>
+                            <div class="schedule-color science"></div>
+                            <div class="schedule-info"><h4>تأخیر گروهی</h4><p>سرویس شماره ۳</p></div>
+                            <span class="schedule-status current">انجام شد</span>
+                        </div>
+                        <div class="schedule-item">
+                            <div class="schedule-time"><strong>۸:۳۰</strong><span>۹:۰۰</span></div>
+                            <div class="schedule-color persian"></div>
+                            <div class="schedule-info"><h4>تلفن تحویل‌نشده</h4><p>کلاس یازدهم</p></div>
+                        </div>
+                        <div class="schedule-item">
+                            <div class="schedule-time"><strong>۱۰:۰۰</strong><span>۱۰:۳۰</span></div>
+                            <div class="schedule-color english"></div>
+                            <div class="schedule-info"><h4>اطلاعیه جلسه اولیا</h4><p>آماده ارسال · پیش‌نویس</p></div>
+                        </div>
+                    </div>
+                </div>
+
+            </section>
+
+
+            <!-- Bottom Section -->
+            <section class="dashboard-grid bottom-grid">
+
+                <div class="dashboard-card">
+                    <div class="card-header">
+                        <div>
+                            <h3>حضور کلاس‌ها</h3>
+                            <p>درصد حضور امروز</p>
+                        </div>
+                        <a href="#" class="view-all">گزارش کامل</a>
+                    </div>
+                    <div class="progress-list">
+                        <div class="progress-item">
+                            <div class="progress-head"><div><h4>دهم الف</h4><span>۳۲ دانش‌آموز</span></div><strong>۹۷٪</strong></div>
+                            <div class="progress-track"><div class="progress-fill " style="width:97%"></div></div>
+                        </div>
+                        <div class="progress-item">
+                            <div class="progress-head"><div><h4>دهم ب</h4><span>۳۰ دانش‌آموز</span></div><strong>۹۰٪</strong></div>
+                            <div class="progress-track"><div class="progress-fill orange" style="width:90%"></div></div>
+                        </div>
+                        <div class="progress-item">
+                            <div class="progress-head"><div><h4>یازدهم</h4><span>۳۴ دانش‌آموز</span></div><strong>۹۴٪</strong></div>
+                            <div class="progress-track"><div class="progress-fill blue" style="width:94%"></div></div>
+                        </div>
+                        <div class="progress-item">
+                            <div class="progress-head"><div><h4>دوازدهم</h4><span>۲۸ دانش‌آموز</span></div><strong>۹۶٪</strong></div>
+                            <div class="progress-track"><div class="progress-fill purple" style="width:96%"></div></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="dashboard-card">
+                    <div class="card-header">
+                        <div>
+                            <h3>اعلان‌های اخیر</h3>
+                            <p>آخرین رویدادهای مدرسه</p>
+                        </div>
+                        <a href="#" class="view-all">همه اعلان‌ها</a>
+                    </div>
+                    <div class="notification-list">
+                        <div class="notification-item">
+                            <div class="notification-icon blue-notification">⏱</div>
+                            <div class="notification-info">
+                                <h4>تأخیر گروهی</h4>
+                                <p>سرویس شماره ۳ با ۶ دانش‌آموز دیر رسید.</p>
+                                <span>امروز · ۷:۵۰</span>
+                            </div>
+                        </div>
+                        <div class="notification-item">
+                            <div class="notification-icon orange-notification">📱</div>
+                            <div class="notification-info">
+                                <h4>تلفن تحویل‌نشده</h4>
+                                <p>چند تلفن در کلاس یازدهم تحویل داده نشده است.</p>
+                                <span>امروز · ۸:۳۰</span>
+                            </div>
+                        </div>
+                        <div class="notification-item">
+                            <div class="notification-icon green-notification">✉</div>
+                            <div class="notification-info">
+                                <h4>اطلاعیه جلسه اولیا</h4>
+                                <p>پیش‌نویس آماده ارسال است.</p>
+                                <span>دیروز · ۱۵:۰۰</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </section>
+
+
+            <!-- Footer -->
+            <footer class="dashboard-footer">
+                <p>© 2026 SMART SCHOOL | تمامی حقوق محفوظ است.</p>
+                <span>ساخته شده برای یادگیری بهتر 🌱</span>
+            </footer>
+
+        </div>
+    </main>
+</div>
+
+<script src="../js/panel.js"></script>
+</body>
+</html>
